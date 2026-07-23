@@ -4,7 +4,7 @@ PROJECT 1: THE RESPONSIVE ARCHITECTURE - SUMMARY REPORT
 Intern Name: Full Stack Developer
 Program: DecodeLabs Industrial Internship 
 Project Track: Frontend UI/UX Architecture (Mobile-First Paradigm) 
-🔗 **[Live Demo: Interactivity Core & Responsive Dashboard](https://github.com/misbahj133/DecodeLabs-Internship-Task-1/issues/1)**
+🔗 **[Live Demo: Interactivity Core & Responsive Dashboard](https://github.com/misbahj133/DecodeLabs-Internship-Task-1/issues/1#issue-4959436746)**
 
 ------------------------------------------------------------------------
 1. PROJECT OVERVIEW
